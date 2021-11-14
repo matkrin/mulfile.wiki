@@ -9,11 +9,11 @@
 | xres           | int                 | Resolution in x-direction (in pixels)                                               |
 | yres           | int                 | Resolution in y-direction (in pixels)                                               |
 | zres           | int                 |                                                                                     |
-| datetime       | datatime.datetime   | Datetime of image acquisition (YYYY-MM-DD hh:mm:ss)                                 |
+| datetime       | datetime.datetime   | Datetime of image acquisition (YYYY-MM-DD hh:mm:ss)                                 |
 | xsize          | int                 | Size of the image in x-direction (in nm)                                            |
 | ysize          | int                 | Size of the image in y-direction (in nm)                                            |
-| xoffset        | int                 | Offset of the image in x-direction from 0 (in nm)                              |
-| yoffset        | int                 | Offset of the image in y-direction from 0 (in nm)                              |
+| xoffset        | int                 | Offset of the image in x-direction from 0 (in nm)                                   |
+| yoffset        | int                 | Offset of the image in y-direction from 0 (in nm)                                   |
 | zscale         | int                 |                                                                                     |
 | tilt           | int                 | Rotation of x-scan-direction (in degree)                                            |
 | speed          | float               | Image acquisition time (in seconds)                                                 |
