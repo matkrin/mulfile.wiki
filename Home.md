@@ -1,7 +1,7 @@
 ## Properties of a MulImage object
 
 
-| Property       | Type                | Description                                                                         |
+| Attribute      | Type                | Description                                                                         |
 |----------------|---------------------|-------------------------------------------------------------------------------------|
 | img_num        | int                 | Number of the image in the file (starting at 1)                                     |
 | img_id         | str                 | Filename without extension with underscore and img_num                              |
